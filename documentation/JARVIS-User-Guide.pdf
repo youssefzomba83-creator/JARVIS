@@ -1,0 +1,264 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 2795 >>
+stream
+BT
+/F1 20 Tf
+54 730 Td
+(J.A.R.V.I.S. User Guide) Tj
+0 -16 Td
+/F1 11 Tf
+() Tj
+0 -16 Td
+/F1 11 Tf
+(Install) Tj
+0 -16 Td
+/F1 11 Tf
+() Tj
+0 -16 Td
+/F1 11 Tf
+(? 1. Download JARVIS-Setup.exe from the official ClickLytics release location.) Tj
+0 -16 Td
+/F1 11 Tf
+(? 2. Review the Windows publisher/signature warning. Do not bypass security warnings) Tj
+0 -16 Td
+/F1 11 Tf
+(from an untrusted source.) Tj
+0 -16 Td
+/F1 11 Tf
+(? 3. Double-click the installer and choose Install.) Tj
+0 -16 Td
+/F1 11 Tf
+(? 4. Choose the installation folder and shortcut options.) Tj
+0 -16 Td
+/F1 11 Tf
+(? 5. Open J.A.R.V.I.S. from the desktop or Start Menu.) Tj
+0 -16 Td
+/F1 11 Tf
+() Tj
+0 -16 Td
+/F1 11 Tf
+(The packaged application is designed not to require Python, Node.js, Git, or terminal) Tj
+0 -16 Td
+/F1 11 Tf
+(setup.) Tj
+0 -16 Td
+/F1 11 Tf
+() Tj
+0 -16 Td
+/F1 11 Tf
+(First connection) Tj
+0 -16 Td
+/F1 11 Tf
+() Tj
+0 -16 Td
+/F1 11 Tf
+(? 1. Install and start [Ollama]\(https://ollama.com/\) separately if it is not already) Tj
+0 -16 Td
+/F1 11 Tf
+(available.) Tj
+0 -16 Td
+/F1 11 Tf
+(? 2. Open Settings ? Local AI Engine.) Tj
+0 -16 Td
+/F1 11 Tf
+(? 3. Confirm the Ollama address is http://127.0.0.1:11434.) Tj
+0 -16 Td
+/F1 11 Tf
+(? 4. Install or enter an available model name. The default is qwen3.5:4b.) Tj
+0 -16 Td
+/F1 11 Tf
+(? 5. Save settings and ask ?Jarvis, are you there??) Tj
+0 -16 Td
+/F1 11 Tf
+() Tj
+0 -16 Td
+/F1 11 Tf
+(If Ollama is unavailable, the interface reports that condition instead of pretending an) Tj
+0 -16 Td
+/F1 11 Tf
+(AI response was generated.) Tj
+0 -16 Td
+/F1 11 Tf
+() Tj
+0 -16 Td
+/F1 11 Tf
+(Ask for programming help) Tj
+0 -16 Td
+/F1 11 Tf
+() Tj
+0 -16 Td
+/F1 11 Tf
+(? 1. Open Settings ? Privacy & Coding.) Tj
+0 -16 Td
+/F1 11 Tf
+(? 2. Select the folder containing your project as the coding workspace.) Tj
+0 -16 Td
+/F1 11 Tf
+(? 3. Enable build mode only when you want the assistant to modify files or run) Tj
+0 -16 Td
+/F1 11 Tf
+(allowlisted tests.) Tj
+0 -16 Td
+/F1 11 Tf
+(? 4. Ask for a feature, bug fix, refactor, explanation, or test run.) Tj
+0 -16 Td
+/F1 11 Tf
+() Tj
+0 -16 Td
+/F1 11 Tf
+(The assistant can read and search workspace text, create or replace text files, and run) Tj
+0 -16 Td
+/F1 11 Tf
+(selected test/inspection commands. It cannot access absolute paths outside the) Tj
+0 -16 Td
+/F1 11 Tf
+(workspace, read your .env or private keys, or run arbitrary shell commands. Review) Tj
+0 -16 Td
+/F1 11 Tf
+(proposed changes and test results before committing or publishing them.) Tj
+0 -16 Td
+/F1 11 Tf
+() Tj
+0 -16 Td
+/F1 11 Tf
+(Voice and camera) Tj
+0 -16 Td
+/F1 11 Tf
+() Tj
+0 -16 Td
+/F1 11 Tf
+(? - Use the microphone button for push-to-talk. Windows must grant microphone access.) Tj
+0 -16 Td
+/F1 11 Tf
+(? - Local transcription requires Faster-Whisper and its model. Local speech requires) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 2277 >>
+stream
+BT
+/F1 20 Tf
+54 730 Td
+(Piper and a voice model. If unavailable, the interface identifies the browser fallback.) Tj
+0 -16 Td
+/F1 11 Tf
+(? - Use Hand Tracking ? Enable to permit camera access. Disable it when not needed;) Tj
+0 -16 Td
+/F1 11 Tf
+(camera tracks are released on disable and application close.) Tj
+0 -16 Td
+/F1 11 Tf
+(? - Pinch rotates the globe, two hands zoom, thumbs up requests listening, a fist sleeps) Tj
+0 -16 Td
+/F1 11 Tf
+(the assistant state, and a victory sign toggles media.) Tj
+0 -16 Td
+/F1 11 Tf
+() Tj
+0 -16 Td
+/F1 11 Tf
+(Continuous wake-word listening is not enabled by the current build.) Tj
+0 -16 Td
+/F1 11 Tf
+() Tj
+0 -16 Td
+/F1 11 Tf
+(Memory and privacy) Tj
+0 -16 Td
+/F1 11 Tf
+() Tj
+0 -16 Td
+/F1 11 Tf
+(Open Memory to save, search, pin, or delete personal facts and project information. Data) Tj
+0 -16 Td
+/F1 11 Tf
+(is stored locally in SQLite. Use the developer documentation for import/export and data-) Tj
+0 -16 Td
+/F1 11 Tf
+(location details. Do not ask the assistant to store passwords or private credentials.) Tj
+0 -16 Td
+/F1 11 Tf
+() Tj
+0 -16 Td
+/F1 11 Tf
+(Troubleshooting) Tj
+0 -16 Td
+/F1 11 Tf
+() Tj
+0 -16 Td
+/F1 11 Tf
+(? - AI offline: start Ollama and verify the connection/model in Settings.) Tj
+0 -16 Td
+/F1 11 Tf
+(? - Camera unavailable: grant Windows camera permission and check that another) Tj
+0 -16 Td
+/F1 11 Tf
+(application is not exclusive-locking the device.) Tj
+0 -16 Td
+/F1 11 Tf
+(? - Microphone unavailable: grant Windows microphone permission and select a working) Tj
+0 -16 Td
+/F1 11 Tf
+(input device.) Tj
+0 -16 Td
+/F1 11 Tf
+(? - Voice unavailable: install the optional voice dependencies and a Piper model, or use) Tj
+0 -16 Td
+/F1 11 Tf
+(the identified browser fallback.) Tj
+0 -16 Td
+/F1 11 Tf
+(? - Build command blocked: enable build mode, use a workspace-relative path, and choose) Tj
+0 -16 Td
+/F1 11 Tf
+(an allowlisted test/inspection command.) Tj
+0 -16 Td
+/F1 11 Tf
+(? - Installer warning: verify the official ClickLytics source and use a properly signed) Tj
+0 -16 Td
+/F1 11 Tf
+(release when available.) Tj
+0 -16 Td
+/F1 11 Tf
+() Tj
+0 -16 Td
+/F1 11 Tf
+(Run Settings ? Diagnostics ? Run diagnostics for component-level status. Personal data) Tj
+0 -16 Td
+/F1 11 Tf
+(is preserved by diagnostics and repair operations.) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000003094 00000 n 
+0000003220 00000 n 
+0000005549 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+5619
+%%EOF

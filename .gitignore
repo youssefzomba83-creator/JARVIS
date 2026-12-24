@@ -1,0 +1,14 @@
+node_modules/
+frontend/dist/
+release/
+build/
+backend/runtime/
+backend/.venv/
+.build-venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vite/
+*.log
+.DS_Store

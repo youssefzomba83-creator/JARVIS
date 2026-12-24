@@ -1,0 +1,34 @@
+J.A.R.V.I.S. THIRD-PARTY NOTICES
+
+This file lists the principal redistributed dependencies and their license families. Exact versions are pinned in package.json/package-lock.json and requirements*.txt. Consult each package's installed LICENSE file for the complete legal text.
+
+Python:
+- FastAPI — MIT License
+- Uvicorn — BSD-3-Clause License
+- Pydantic — MIT License
+- HTTPX — BSD-3-Clause License
+- psutil — BSD-3-Clause License
+- PyInstaller — GPL-2.0-or-later with a special exception for generated applications; review before redistribution
+- Faster-Whisper — MIT License (optional voice dependency)
+- Piper TTS — MIT License (optional voice dependency)
+- OpenCV — Apache-2.0 License (optional vision dependency)
+- MediaPipe — Apache-2.0 License (optional vision dependency)
+- NumPy — BSD-3-Clause License
+
+JavaScript:
+- React and React DOM — MIT License
+- Three.js — MIT License
+- Zustand — MIT License
+- Framer Motion — MIT License
+- Lucide React — ISC License
+- Electron — MIT License
+- electron-builder — MIT License
+- Vite — MIT License
+- TypeScript — Apache-2.0 License
+- topojson-client — BSD-3-Clause License
+- world-atlas / Natural Earth data — public-domain map data; see the package notice
+- Fontsource Inter, Orbitron, and JetBrains Mono packages — font software distributed under the SIL Open Font License 1.1; font names and licenses remain with their respective authors
+
+Open-Meteo weather data is retrieved from the Open-Meteo service under its applicable terms. Ollama and AI model weights are separate third-party components with their own licenses; install and redistribute them only in accordance with those licenses.
+
+The JARVIS logo and interface artwork in resources/icons were generated specifically for this project. No third-party executable installers or unlicensed media assets are bundled by the source repository.
