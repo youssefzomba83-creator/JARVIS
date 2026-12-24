@@ -1,0 +1,79 @@
+{
+  "name": "jarvis-ai-desktop-assistant",
+  "version": "2.0.0",
+  "private": true,
+  "description": "J.A.R.V.I.S. local AI desktop assistant and coding companion",
+  "author": "ClickLytics",
+  "main": "electron/main/index.js",
+  "scripts": {
+    "dev": "concurrently -k \"npm:dev:frontend\" \"npm:dev:backend\" \"npm:dev:electron\"",
+    "dev:frontend": "vite --config frontend/vite.config.ts",
+    "dev:backend": "python -m uvicorn jarvis.api.main:app --app-dir backend --host 127.0.0.1 --port 8765 --reload",
+    "dev:electron": "wait-on tcp:127.0.0.1:8765 tcp:127.0.0.1:5173 && cross-env JARVIS_DEV=1 electron .",
+    "build:frontend": "vite build --config frontend/vite.config.ts",
+    "build:electron": "npm run build:frontend && electron-builder --win x64",
+    "test": "vitest run",
+    "test:backend": "python -m pytest backend/tests"
+  },
+  "dependencies": {
+    "@fontsource/inter": "5.1.1",
+    "@fontsource/jetbrains-mono": "5.1.1",
+    "@fontsource/orbitron": "5.1.1",
+    "framer-motion": "^11.15.0",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.172.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2",
+    "zustand": "^5.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@types/three": "^0.172.0",
+    "@types/topojson-client": "^3.1.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "cross-env": "^7.0.3",
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5",
+    "vitest": "^2.1.8",
+    "wait-on": "^8.0.1"
+  },
+  "build": {
+    "appId": "com.clicklytics.jarvis",
+    "productName": "J.A.R.V.I.S.",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "electron/**/*",
+      "frontend/dist/**/*",
+      "backend/**/*",
+      "!backend/tests/**/*",
+      "!backend/**/__pycache__/**/*",
+      "resources/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "resources/icons/jarvis.ico",
+      "artifactName": "JARVIS-Setup.exe"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "J.A.R.V.I.S.",
+      "uninstallDisplayName": "J.A.R.V.I.S. AI Desktop Assistant"
+    }
+  }
+}
